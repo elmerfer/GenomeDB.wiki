@@ -3,7 +3,7 @@ The Instalation of Human Genomes is easy. Just calling the following functions:
 library(GenomeDB)
 AddHumanGenomes()
 ```
-This function may take time, and it will download the GRCh38 human genome version from ftp://ftp.ensembl.org/pub/release-104/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz and the GTF annotation file from //ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/gencode.v38.annotation.gtf.gz.
+This function may take time, and it will download the GRCh38 human genome version from ftp://ftp.ensembl.org/pub/release-104/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz and the GTF annotation file from [ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/gencode.v38.annotation.gtf.gz](ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/gencode.v38.annotation.gtf.gz).
 
 This genome.annotation pair is saved as "GRCh38+GENECODE" version in the GenomeDB data base.
 
