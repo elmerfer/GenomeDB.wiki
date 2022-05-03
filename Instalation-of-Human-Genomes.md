@@ -13,3 +13,12 @@ genome.gtf <- GetGenome(species="Human", version="GRCh38+GENECODE")
 file.exists(genome.gtf$fasta)
 file.exists(genome.gtf$gtf)
 ```
+
+If you what to install other genomes you may use:
+```
+AddHumanGenomes(species = "Human",
+                urlFasta = "ftp://ftp.ensembl.org/pub/release-104/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz",
+                urlGTF ="ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/gencode.v38.annotation.gtf.gz",
+                version = "GRCh38+GENECODE"
+                )
+```
