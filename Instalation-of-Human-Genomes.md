@@ -2,7 +2,7 @@ The Instalation of Human Genomes is easy. Just calling the following functions:
 ```
 library(GenomeDB)
 ```
-Prior to the download and instalation of genomes and annotations, the user should specify where the database structure will be created (file directory into your system).
+Prior to download and install genomes and annotations, the user should specify where the database structure will be created (file directory into your system).
 ```
 SetDBdirectory("my/favorite/directory")
 ```
